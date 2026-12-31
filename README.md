@@ -2,11 +2,15 @@
 
 Make songs on a Windows PC using a local NVIDIA GPU. Describe the sound, add your own lyrics or leave them blank for an instrumental, and save the result as a WAV file. The song engine uses ACE-Step 1.5.
 
-This repository contains the source code for the desktop app. The first setup downloads the engines and models you choose. There is no prebuilt installer or model bundle in this repository.
+## Install on Windows
+
+[**Download The Workshop for Windows x64**](https://github.com/icalbert101/the-workshop/releases/latest) and run the setup file. The installer is unsigned, so Windows may display an unknown publisher warning. Choose a folder your account can write to. You can skip the source instructions and go straight to [Make your first song](#make-your-first-song).
+
+The desktop installer includes the app. The first setup downloads the engines and models you choose. Song generation requires a CUDA-capable NVIDIA GPU, a current driver, an internet connection for setup and plenty of free disk space. Node.js is only needed when running from source.
 
 ## Run the app
 
-Use Windows x64 with Node.js 24 and npm. Song generation also needs a CUDA-capable NVIDIA GPU with a current driver. Choose a short, writable local folder with plenty of free space for the engine and model downloads.
+Use Windows x64 with Node.js 24 and npm. Choose a short, writable local folder.
 
 Download the source from **Code → Download ZIP** and extract it. Open a terminal in the folder containing `package.json` and run these commands.
 
