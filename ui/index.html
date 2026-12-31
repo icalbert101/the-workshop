@@ -1,0 +1,11 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>The Workshop</title><link rel="stylesheet" href="/style.css"><link rel="stylesheet" href="/game/game-maker.css"></head>
+<body><main id="workshop" class="workshop" aria-label="The Workshop creative suite">
+ <img class="artboard" src="/assets/approved-workshop.png" alt="" aria-hidden="true">
+ <div class="suite-mark"><img src="/assets/workshop.svg" alt="The Workshop"></div>
+ <header class="masthead"><h1 id="title">Voice Workshop</h1><span class="engraving">LOCAL TOOLS.<br>MAKE SOMETHING YOURS.</span><button id="settings" class="metal settings" title="Engines and settings">⚙ <span>Engine room</span></button></header>
+ <nav id="apps" class="app-rail" aria-label="Creative apps"></nav>
+ <section class="workspace" id="workspace" aria-live="off"></section>
+ <aside class="buddy"><div class="buddy-label"><i></i> STUDIO BUDDY <button id="quiet" aria-label="Quiet mode" title="Pause buddy comments">◌</button></div><div class="lamp-art" aria-hidden="true"></div><div class="buddy-note" id="buddy-note">Write a line. Find its voice. I’ll keep track of the little things.</div><div class="buddy-buttons"><button class="paper" id="buddy-action">✦ Show me around</button><button class="metal" id="open-output">▱ My output folder</button></div><div id="gpu-label" class="gpu-label">Checking your studio…</div><small class="buddy-foot">Your work stays on this computer.<br>Comments follow your actions.</small></aside>
+ <footer class="system-strip"><span id="status-light">●</span><span id="system-status">Warming up the workshop</span><button id="show-jobs">Jobs <span id="job-count">0</span></button></footer>
+</main><dialog id="modal"><button class="close-dialog" aria-label="Close">×</button><div id="modal-body"></div></dialog><div id="toast" role="status"></div><script type="module" src="/app.js"></script></body></html>

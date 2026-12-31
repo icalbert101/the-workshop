@@ -1,0 +1,27 @@
+{
+  "name": "the-workshop",
+  "version": "0.2.0",
+  "description": "A local creative workshop with a vintage stereo soul",
+  "author": "The Workshop",
+  "private": true,
+  "type": "module",
+  "main": "desktop/main.cjs",
+  "scripts": {
+    "start": "electron .",
+    "serve": "node server.mjs",
+    "test": "node --test tests/*.test.mjs game/*.test.mjs",
+    "pack": "electron-builder --win dir",
+    "dist": "electron-builder --win nsis"
+  },
+  "devDependencies": {"electron": "^40.0.0", "electron-builder": "^26.0.12"},
+  "build": {
+    "appId": "studio.theworkshop.desktop",
+    "productName": "The Workshop",
+    "asar": true,
+    "directories": {"output": "release"},
+    "files": ["desktop/**", "ui/**", "game/**", "backend/**", "server.mjs", "package.json"],
+    "extraResources": [{"from":"backend","to":"backend"},{"from":"tools","to":"tools"},{"from":"THIRD-PARTY.md","to":"THIRD-PARTY.md"}],
+    "win": {"target": [{"target":"nsis","arch":["x64"]}], "icon":"desktop/workshop.ico", "signExecutable": false},
+    "nsis": {"oneClick":false,"allowToChangeInstallationDirectory":true,"perMachine":false,"createDesktopShortcut":true,"createStartMenuShortcut":true,"artifactName":"Workshop-Setup-${version}.exe"}
+  }
+}
